@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>복습용 페이지</title>
+</head>
+<body>
+</body>
+</html>
+<script>
+    let numbers = [1,2,3,4,5,6];
+    // let result = [10,20,30,40,50,60];
+
+    let result = [];
+    for(let i = 0; i<numbers.length; i++){
+        result.push(numbers[i] * 10);
+    }
+
+    // let result2 = [
+    //     "<div>10</div>",
+    //     "<div>20</div>",
+    //     "<div>30</div>",
+    //     "<div>40</div>",
+    //     "<div>50</div>",
+    //     "<div>60</div>"
+    // ];
+    let result2 = [];
+    // for(let i = 0; i < numbers.length; i++){
+    //      "<div>" + (numbers[i]*10) + "</div>"
+    //     `<div>${numbers[i]*10}</div>`
+    //     result2.push(`<div>${numbers[i]*10}</div>`);
+    // }
+    ///////////////////////////////////////////////
+    function change(num){
+        return num * 10;
+    }
+
+    let result3 = numbers.map(change);
+    console.log(result3)
+
+    ////////////////////////////////////////////////
+    function change2(num){
+        return `<div>${num*10}</div>`;
+    }
+
+    let result4 = numbers.map(change2)
+    console.log(result4)
+    ////////////////////////////////////////
+
+    let result5 = numbers.map( (num) => {
+        return `<div>${num*10}</div>`;
+    } );
+    console.log(result5);
+    ////////////////////////////////////////
+    let result6 = numbers.map((num) => `<div>${num*10}</div>`);
+
+
+
+
+
+
+
+
+
+</script>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+</body>
+</html>
+<script>
+    let data = {
+        a: 100,
+        c: {
+            d:1
+        }
+    }
+    console.log("a:", data.a);
+    console.log("b:", data.b); // undefined
+    console.log('b' in data); //
+    //////////////////////////////////////////////////////
+    console.log(data?.a)
+    console.log(data?.b)
+    data?.e?.d
+    //////////////////////////////////////////////////////
+    console.log(data.a ?? 'ㅋ')
+    console.log(data.b ?? 'ㅋ')
+
+
+
+
+
+
+
+
+
+</script>
